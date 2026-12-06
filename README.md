@@ -4,6 +4,8 @@ Offline Windows keyboard-layout fixer for Persian and English.
 
 Select wrong-layout text and press **Ctrl+Alt+Space**, or simply type and let KeyFix fix the last word/line. Everything runs locally; no network, no telemetry, no permanent keystroke logging.
 
+**Download:** [Latest release](https://github.com/gssj007/KeyFix/releases/latest) — installer (recommended) or portable ZIP.
+
 - Persian ⇄ English conversion by physical Windows key positions
 - CMD / PowerShell / Windows Terminal aware (line mode, never sends Enter)
 - UIAutomation selection capture + safe Unicode SendInput replacement
@@ -29,6 +31,8 @@ sghl              →  سلام
 ```
 
 ### نصب
+
+**دانلود:** [آخرین نسخه در Releases](https://github.com/gssj007/KeyFix/releases/latest)
 
 - **نیازمندی:** Windows 10 (۱۸۰۹ یا جدیدتر) یا Windows 11 — x64. نیازی به نصب .NET، اینترنت یا حساب کاربری نیست.
 - **روش اول (نصب‌کننده):** فایل `KeyFix-Setup-1.0.0.exe` را (از خروجی `artifacts\` یا صفحه **Releases**) اجرا کنید. نصب برای کاربر جاری انجام می‌شود و به Administrator نیاز ندارد. اگر SmartScreen پیام داد، از **More info → Run anyway** ادامه دهید (فایل فعلاً امضای Code Signing ندارد).
