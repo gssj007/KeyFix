@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Version>1.0.0</Version>
+    <Authors>KeyFix</Authors>
+    <Product>KeyFix</Product>
+    <Description>Offline keyboard-layout correction engine for Persian and English on Windows.</Description>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\fa_20k.txt" />
+    <EmbeddedResource Include="Resources\en_20k.txt" />
+    <EmbeddedResource Include="Resources\tech_terms.txt" />
+  </ItemGroup>
+
+</Project>

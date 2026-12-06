@@ -1,0 +1,22 @@
+# Build outputs
+artifacts/
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+
+# Local/test-only files
+*.log
+*.tmp
+*.bak
+TestResults/
+*.trx
+coverage*.xml
+coverage*.json
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
