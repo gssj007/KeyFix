@@ -83,7 +83,7 @@ sghl              →  سلام
 نیازمندی‌ها: .NET 8 SDK (یا جدیدتر) و Inno Setup 6 برای ساخت نصب‌کننده.
 
 ```powershell
-git clone <repository>
+git clone https://github.com/gssj007/KeyFix.git
 cd KeyFix
 .\build.ps1
 ```
